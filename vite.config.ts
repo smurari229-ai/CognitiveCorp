@@ -7,7 +7,7 @@ export default defineConfig(() => {
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
-        '@': new URL('.', import.meta.url).pathname,
+        '@': import.meta.dirname,
       },
     },
     server: {
